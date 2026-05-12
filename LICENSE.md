@@ -1,4 +1,4 @@
-#  
+#  hidden Scripts for re:rangers x offers the most advanced re:rangers x Script, with teleport and custom skins. Perfect for dominating any match.
 
 
 
